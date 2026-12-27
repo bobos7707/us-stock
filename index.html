@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>🇺🇸 미국 주식 분석 · BOBOS</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🇺🇸</text></svg>">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+:root{--bg:#F8F8F6;--card:#FFFFFF;--ink:#0A0D12;--body:#414A56;--mut:#606975;--line:rgba(10,13,18,.09);--acc:#0052CC;--shadow:0 16px 38px -19px rgba(10,25,50,.19);--glass:rgba(248,248,246,.72);--chip:#EFF3F8;--grn:#0E7C3A;--red:#C81E1E}
+@media(prefers-color-scheme:dark){:root{--bg:#07090D;--card:#0E1218;--ink:#F2F5F9;--body:#C3CBD6;--mut:#8A94A3;--line:rgba(255,255,255,.09);--acc:#4C9AFF;--shadow:0 16px 38px -19px rgba(0,0,0,.6);--glass:rgba(7,9,13,.72);--chip:#141B26;--grn:#3FB950;--red:#F85149}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--body);font-family:"Pretendard Variable",Pretendard,-apple-system,"Segoe UI","Malgun Gothic",sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1280px;margin:0 auto;padding:0 clamp(20px,5.4vw,92px)}
+nav.top{position:sticky;top:0;z-index:50;background:var(--glass);backdrop-filter:blur(14px) saturate(1.4);border-bottom:1px solid var(--line)}
+nav.top .in{max-width:1280px;margin:0 auto;padding:14px clamp(20px,5.4vw,92px);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.bobos-logo{display:inline-flex;align-items:center;gap:10px;line-height:1;white-space:nowrap;text-decoration:none}.bobos-mark{width:32px;height:32px;flex:none;border-radius:9px;display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#0052cc,#00a3ff 58%,#00c98a);color:#fff;font-size:19px;font-weight:900;letter-spacing:-.04em;box-shadow:0 6px 16px rgba(0,82,204,.30);transform:rotate(-3deg);transition:transform .18s ease}.bobos-logo:hover .bobos-mark{transform:rotate(0) scale(1.06)}.bobos-word{font-size:23px;font-weight:900;letter-spacing:-.035em;color:var(--ink)}.bobos-sys{font-size:15px;font-weight:850;letter-spacing:.22em;color:var(--acc);margin-top:3px}.bobos-dot{width:7px;height:7px;flex:none;border-radius:50%;background:#00c98a;box-shadow:0 0 0 4px rgba(0,201,138,.16);margin-left:-5px;align-self:flex-start;margin-top:2px}/* BOBOS 로고 3+5 조합(그라데이션 슬래시+스택형) 2026-12-26 사용자 선택 */.bobos-logo{display:inline-flex;flex-direction:column;align-items:flex-start;gap:5px;line-height:1;white-space:nowrap;text-decoration:none;vertical-align:middle}.bobos-big{font-size:27px;font-weight:900;letter-spacing:-.03em;line-height:1}.bobos-grad{background:linear-gradient(90deg,#0052CC,#00B8D9);-webkit-background-clip:text;background-clip:text;color:transparent}.bobos-slash{color:#00B8D9;font-weight:900;margin-left:3px}.bobos-under{display:flex;align-items:center;gap:8px}.bobos-line{height:3px;width:34px;flex:none;border-radius:2px;background:linear-gradient(90deg,#0052CC,#00B8D9)}.bobos-sys2{font-size:10.5px;font-weight:800;letter-spacing:.48em;color:#2E7CD6}.bobos-logo-sm{gap:3px;margin-right:12px}.bobos-logo-sm .bobos-big{font-size:16px}.bobos-logo-sm .bobos-line{height:2px;width:20px}.bobos-logo-sm .bobos-sys2{font-size:7px;letter-spacing:.42em}.bobos-foot{display:flex;align-items:center;gap:4px;flex-wrap:wrap}@media(max-width:640px){.bobos-big{font-size:22px}.bobos-sys2{font-size:9px;letter-spacing:.4em}.bobos-logo-sm .bobos-big{font-size:16px}}.bobos-sub{font-size:14px;font-weight:700;color:var(--mut);border-left:1px solid rgba(128,140,160,.35);padding-left:12px;margin-left:2px}@media(max-width:640px){.bobos-word{font-size:20px}.bobos-sys{font-size:12px;letter-spacing:.16em}.bobos-mark{width:28px;height:28px;font-size:17px}.bobos-sub{display:none}}
+nav.top .links{display:flex;gap:18px;font-size:14px;font-weight:600;color:var(--mut);flex-wrap:wrap}
+nav.top .links a:hover{color:var(--acc)}
+header{padding:clamp(44px,7vw,84px) 0 clamp(28px,4vw,48px)}
+.label{font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.24em;color:var(--acc);font-weight:700}
+h1{font-size:clamp(40px,6.5vw,76px);font-weight:800;letter-spacing:-.03em;line-height:1.05;color:var(--ink);margin:14px 0 14px}
+h1 .thin{color:var(--mut);font-weight:300}
+.lede{font-size:clamp(16px,2.2vw,20px);max-width:780px;line-height:1.55}
+.upd{margin-top:14px;font-size:13px;color:var(--mut)}
+.upd b{color:var(--ink)}
+.stats{display:flex;flex-wrap:wrap;margin-top:36px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat{flex:1;min-width:160px;padding:18px 20px 18px 0}
+.stat b{display:block;font-family:"JetBrains Mono",monospace;font-size:clamp(24px,3.2vw,36px);font-weight:700;color:var(--ink);letter-spacing:-.02em}
+.stat span{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.16em;color:var(--mut)}
+section{padding:clamp(32px,4.5vw,52px) 0 8px}
+.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:6px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(24px,3.2vw,34px);font-weight:800;letter-spacing:-.02em;color:var(--ink)}
+.sec-head .n{font-family:"JetBrains Mono",monospace;color:var(--acc);font-weight:700;font-size:14px;background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:2px 11px}
+.why{background:var(--chip);border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:14px;margin:10px 0 20px}
+.why b{color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:clamp(14px,1.65vw,24px)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow);transition:transform .18s}
+.card:hover{transform:translateY(-3px)}
+.kicker{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.16em;color:var(--mut);font-weight:700}
+.card h3{font-size:22px;font-weight:800;color:var(--ink);letter-spacing:-.01em}
+.spot{font-family:"JetBrains Mono",monospace;font-size:30px;font-weight:700;color:var(--ink)}
+.levels{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin:14px 0}
+.lv{background:var(--chip);border-radius:10px;padding:8px 10px}
+.lv span{display:block;font-size:11px;color:var(--mut);font-weight:700}
+.lv b{font-family:"JetBrains Mono",monospace;font-size:16px;color:var(--ink)}
+.lv.call b{color:var(--red)}.lv.put b{color:var(--grn)}.lv.zero b{color:var(--acc)}
+.bar-row{display:flex;align-items:center;gap:8px;font-size:12px;font-family:"JetBrains Mono",monospace;margin:3px 0}
+.bar-row .k{width:52px;text-align:right;color:var(--mut)}
+.bar{height:12px;border-radius:3px;min-width:2px}
+.bar.call{background:var(--red);opacity:.75}.bar.put{background:var(--grn);opacity:.75}
+.bar-row .v{color:var(--mut)}
+.regime{display:inline-block;font-size:12px;font-weight:800;border-radius:999px;padding:2px 10px;background:var(--chip);color:var(--acc)}
+.tblwrap{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);overflow-x:auto}
+table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:13.5px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+th{color:var(--mut);font-size:12px;font-weight:700;cursor:pointer;user-select:none}
+th:first-child,td:first-child{text-align:left;font-weight:800;color:var(--ink)}
+tr:last-child td{border-bottom:none}
+.pos{color:var(--grn);font-weight:700}.neg{color:var(--red);font-weight:700}
+.news{display:grid;gap:10px}
+.news a{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;box-shadow:var(--shadow);display:block;transition:transform .15s}
+.news a:hover{transform:translateY(-2px)}
+.news .t{font-weight:700;color:var(--ink);font-size:15px}
+.news .m{font-size:12.5px;color:var(--mut);margin-top:3px}
+.news .s{font-size:13.5px;color:var(--mut);margin-top:5px;line-height:1.55}
+.langtoggle{margin-left:auto;display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--chip)}
+.langtoggle button{border:0;background:transparent;color:var(--mut);font:inherit;font-size:12.5px;font-weight:700;padding:3px 13px;cursor:pointer}
+.langtoggle button.on{background:var(--acc);color:#fff}
+.tag{display:inline-block;font-size:11px;border:1px solid var(--line);background:var(--chip);border-radius:999px;padding:1px 8px;color:var(--acc);font-weight:800;margin-right:4px}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:16px 0 24px;color:var(--mut);font-size:13px}
+.err{color:var(--red);font-weight:700}
+</style>
+</head>
+<body>
+<nav class="top"><div class="in">
+<div><span class="bobos-logo"><span class="bobos-big"><span class="bobos-grad">BOBOS</span><span class="bobos-slash">/</span></span><span class="bobos-under"><span class="bobos-line"></span><span class="bobos-sys2">SYSTEMS</span></span></span><span class="bobos-sub">US STOCK</span></div>
+<div class="links"><a href="#edge">오늘의 판정</a><a href="#gamma">감마 레벨</a><a href="#rs">상대강도</a><a href="#dark">다크풀</a><a href="#cal">이벤트</a><a href="#news">뉴스</a></div>
+</div></nav>
+<div class="wrap">
+<header>
+<div class="label">US EQUITY · DELAYED DATA</div>
+<h1>미국 주식 분석<br><span class="thin">레벨과 흐름으로 본다</span></h1>
+<p class="lede">옵션 감마 레벨, 다크풀 비중, 상대강도, 이벤트 캘린더를 무료·지연 데이터로 모은 화면이야. 실시간 체결 확인(풋프린트)은 데이터 구독이 필요해서 빠져 있어.</p>
+<div class="upd" id="upd">불러오는 중…</div>
+<div class="stats" id="hero-stats"></div>
+</header>
+
+
+<section id="edge">
+<div class="sec-head"><h2>오늘의 판정 · 지표 해석</h2><span class="n" id="edge-n"></span></div>
+<div class="why"><b>왜 보나:</b> 지표 나열이 아니라 "그래서 지금 뭘 봐야 하나"를 자동 계산으로 해석한 거야. 감마 구간·레벨 거리·다크풀·상대강도·이벤트를 겹쳐 판정과 무효조건을 함께 낸다.</div>
+<div class="grid" id="edge-verdicts"></div>
+<div class="tblwrap" style="margin-top:18px"><table id="edge-levels"></table></div>
+<div class="grid" id="edge-signals" style="margin-top:18px"></div>
+<div class="why" id="edge-invalid" style="margin-top:18px"></div>
+<div class="why" id="edge-disclaimer"></div>
+</section>
+
+<section id="gamma">
+<div class="sec-head"><h2>감마 / GEX 레벨</h2><span class="n" id="gamma-n"></span></div>
+<div class="why"><b>왜 보나:</b> 딜러 헤징이 몰리는 가격대야. 콜 월은 저항, 풋 월은 지지로 작용하는 경향이 있고, 제로 감마 아래로 내려가면 변동성이 커지는 구간으로 봐. 현물 15분 지연, 미결제약정은 전일 마감 기준이라 장중 실시간 레벨은 아니야.</div>
+<div class="grid" id="gamma-grid"></div>
+</section>
+
+<section id="rs">
+<div class="sec-head"><h2>상대강도</h2><span class="n">1일 · 5일 · 20일</span></div>
+<div class="why"><b>왜 보나:</b> 돈이 어느 섹터·종목으로 몰리는지 보는 거야. 지수 약세 뒤 개별 종목 약세가 이어지는 전이를 확인하는 용도. 열 제목을 누르면 정렬돼.</div>
+<div class="tblwrap" style="margin-bottom:18px"><table id="rs-sector"></table></div>
+<div class="tblwrap"><table id="rs-stock"></table></div>
+</section>
+
+<section id="dark">
+<div class="sec-head"><h2>다크풀 비중</h2><span class="n" id="dark-n"></span></div>
+<div class="why"><b>왜 보나:</b> 기관 대량 체결이 거래소 밖(다크풀)에서 얼마나 일어났는지야. 비중이 평소보다 튀면 기관 포지션 변화 신호일 수 있어. FINRA 주간 공개라 약 3주 지연이야. 실시간 신호가 아니라 구조·추세 확인용.</div>
+<div class="tblwrap"><table id="dark-tbl"></table></div>
+</section>
+
+<section id="cal">
+<div class="sec-head"><h2>이벤트 캘린더</h2><span class="n">향후 2주</span></div>
+<div class="why"><b>왜 보나:</b> 실적·경제지표 날짜를 미리 알고 그 전후 포지셔닝을 읽는 게 핵심 틀이야. 이벤트 직전 진입은 변동성 확대를 감수하는 거라 일정 확인이 먼저야.</div>
+<div class="tblwrap" style="margin-bottom:18px"><table id="cal-econ"></table></div>
+<div class="tblwrap"><table id="cal-earn"></table></div>
+</section>
+
+<section id="news">
+<div class="sec-head"><h2>뉴스 헤드라인</h2><span class="n" id="news-n"></span><span class="langtoggle" id="news-lang"><button type="button" data-lang="ko">한국어</button><button type="button" data-lang="en">영어 원문</button></span></div>
+<div class="why"><b>왜 보나:</b> 레벨·흐름 움직임의 이유를 확인하는 용도야. 헤드라인만으로 방향을 잡지 말고 위 섹션들과 겹쳐서 봐.</div>
+<div class="news" id="news-list"></div>
+</section>
+
+<footer>
+<span class="bobos-logo bobos-logo-sm"><span class="bobos-big"><span class="bobos-grad">BOBOS</span><span class="bobos-slash">/</span></span><span class="bobos-under"><span class="bobos-line"></span><span class="bobos-sys2">SYSTEMS</span></span></span>© 보보의 영역전개 · <a href="https://t.me/bobo3000s" target="_blank" rel="noopener">t.me/bobo3000s</a><br>
+데이터: Yahoo Finance(15분 지연) · FINRA ATS 주간(약 3주 지연) · TradingView 캘린더. 갱신: 감마·상대강도·뉴스·캘린더는 평일 미국 장 마감 후와 장 전, 다크풀은 주 1회. 투자 판단은 본인 책임이야. <span id="views-8540"></span>
+</footer>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const fmt=(n,d=2)=>n==null?'–':Number(n).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const pct=n=>n==null?'–':(n>0?'+':'')+fmt(n)+'%';
+const cls=n=>n>0?'pos':n<0?'neg':'';
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+async function j(f){const r=await fetch(f+'?t='+Date.now());if(!r.ok)throw new Error(f+' '+r.status);return r.json()}
+
+function sortable(tblId,cols,rows){
+  let key=cols.find(c=>c.def)?.k||cols[0].k,dir=-1;
+  function draw(){
+    const sorted=[...rows].sort((a,b)=>{const x=a[key],y=b[key];if(x==null)return 1;if(y==null)return -1;return (x>y?1:x<y?-1:0)*dir});
+    $(tblId).innerHTML='<colgroup>'+cols.map(c=>`<col style="width:${c.w}%">`).join('')+'</colgroup><tr>'+
+      cols.map(c=>`<th data-k="${c.k}">${c.t}${key===c.k?(dir<0?' ▼':' ▲'):''}</th>`).join('')+'</tr>'+
+      sorted.map(r=>'<tr>'+cols.map(c=>`<td class="${c.cls?c.cls(r):''}">${c.f(r)}</td>`).join('')+'</tr>').join('');
+    $(tblId).querySelectorAll('th').forEach(th=>th.onclick=()=>{const k=th.dataset.k;if(key===k)dir*=-1;else{key=k;dir=-1}draw()});
+  }
+  draw();
+}
+
+(async()=>{
+  const [gamma,rs,cal,news,dark,edge]=await Promise.allSettled([j('data_gamma.json'),j('data_rs.json'),j('data_calendar.json'),j('data_news.json'),j('data_darkpool.json'),j('data_edge.json')]);
+  const upd=[];
+  // 감마
+  if(gamma.status==='fulfilled'){
+    const g=gamma.value;upd.push('감마 '+esc(g.generated_at_kst));
+    const syms=Object.entries(g.symbols);
+    $('gamma-n').textContent=syms.length+'종목 · 15분 지연';
+    $('gamma-grid').innerHTML=syms.map(([sym,v])=>{
+      const cw=v.top_call_strikes?.[0],pw=v.top_put_strikes?.[0];
+      const max=Math.max(...(v.top_call_strikes||[]).map(x=>Math.abs(x.call_gex)),...(v.top_put_strikes||[]).map(x=>Math.abs(x.put_gex)),1);
+      const bars=[...(v.top_call_strikes||[]).slice(0,3).map(x=>({k:x.strike,v:x.call_gex,c:'call'})),
+                  ...(v.top_put_strikes||[]).slice(0,3).map(x=>({k:x.strike,v:x.put_gex,c:'put'}))]
+        .sort((a,b)=>b.k-a.k).map(x=>`<div class="bar-row"><span class="k">${fmt(x.k,0)}</span><div class="bar ${x.c}" style="width:${Math.max(2,Math.abs(x.v)/max*55)}%"></div><span class="v">$${fmt(x.v/1e9)}B</span></div>`).join('');
+      const net=v.total_net_gex_usd_per_1pct;
+      return `<div class="card"><div class="kicker">GAMMA · 만기 ${esc(v.nearest_expiry)}~</div>
+      <h3>${esc(sym)} <span class="regime">${net>=0?'롱감마 · 변동성 억제':'숏감마 · 변동성 확대'}</span></h3>
+      <div class="spot">${fmt(v.spot)}</div>
+      <div class="levels">
+        <div class="lv call"><span>콜 월 (저항)</span><b>${cw?fmt(cw.strike,0):'–'}</b></div>
+        <div class="lv zero"><span>제로 감마</span><b>${fmt(v.zero_gamma_recommended,0)}</b></div>
+        <div class="lv put"><span>풋 월 (지지)</span><b>${pw?fmt(pw.strike,0):'–'}</b></div>
+      </div>${bars}
+      <div style="font-size:12.5px;color:var(--mut);margin-top:8px">순 GEX $${fmt(net/1e9)}B / 1% 변동 · 현물 ${v.spot_delay_minutes}분 지연</div></div>`;
+    }).join('');
+    const spx=g.symbols.SPX;
+    if(spx)$('hero-stats').innerHTML=
+      `<div class="stat"><b>${fmt(spx.spot,0)}</b><span>SPX 현물 (15분 지연)</span></div>
+       <div class="stat"><b>${fmt(spx.zero_gamma_recommended,0)}</b><span>SPX 제로 감마</span></div>
+       <div class="stat"><b>$${fmt(spx.total_net_gex_usd_per_1pct/1e9,1)}B</b><span>SPX 순 GEX / 1%</span></div>
+       <div class="stat"><b>${spx.total_net_gex_usd_per_1pct>=0?'롱감마':'숏감마'}</b><span>딜러 감마 구간</span></div>`;
+  }else $('gamma-grid').innerHTML='<div class="err">감마 데이터 없음</div>';
+  // 상대강도
+  if(rs.status==='fulfilled'){
+    const r=rs.value;upd.push('상대강도 '+esc(String(r.generated_at_kst).replace('T',' ').slice(0,16)));
+    const cols=[{k:'symbol',t:'종목',w:16,f:x=>esc(x.symbol)},{k:'last_close',t:'종가',w:16,f:x=>fmt(x.last_close)},
+      {k:'ret_1d_pct',t:'1일',w:15,f:x=>pct(x.ret_1d_pct),cls:x=>cls(x.ret_1d_pct)},
+      {k:'ret_5d_pct',t:'5일',w:15,f:x=>pct(x.ret_5d_pct),cls:x=>cls(x.ret_5d_pct)},
+      {k:'ret_20d_pct',t:'20일',w:16,f:x=>pct(x.ret_20d_pct),cls:x=>cls(x.ret_20d_pct),def:1},
+      {k:'excess_20d_vs_spy_pp',t:'SPY 대비 20일',w:22,f:x=>x.excess_20d_vs_spy_pp==null?'–':pct(x.excess_20d_vs_spy_pp).replace('%','%p'),cls:x=>cls(x.excess_20d_vs_spy_pp)}];
+    sortable('rs-sector',cols,r.sectors);sortable('rs-stock',cols,r.stocks);
+  }
+  // 다크풀
+  if(dark.status==='fulfilled'){
+    const d=dark.value;upd.push('다크풀 '+esc(d.week_start_date)+' 주');
+    $('dark-n').textContent=d.accessible?('FINRA · '+d.week_start_date+'~'+d.week_end_date+' 주'):'대체 지표';
+    sortable('dark-tbl',[
+      {k:'symbol',t:'종목',w:14,f:x=>esc(x.symbol)},
+      {k:'ats_pct_of_total_market',t:'다크풀 비중',w:20,f:x=>fmt(x.ats_pct_of_total_market)+'%',def:1},
+      {k:'off_exchange_pct_of_total_market',t:'장외 전체 비중',w:22,f:x=>fmt(x.off_exchange_pct_of_total_market)+'%'},
+      {k:'ats_wow_change_pct',t:'전주 대비',w:20,f:x=>pct(x.ats_wow_change_pct),cls:x=>cls(x.ats_wow_change_pct)},
+      {k:'ats_shares',t:'ATS 거래량',w:24,f:x=>(x.ats_shares/1e6).toFixed(1)+'M주'}],d.tickers);
+  }
+  // 캘린더
+  if(cal.status==='fulfilled'){
+    const c=cal.value;
+    $('cal-econ').innerHTML='<colgroup><col style="width:26%"><col style="width:44%"><col style="width:15%"><col style="width:15%"></colgroup><tr><th>일시 (KST)</th><th>경제지표</th><th>예측</th><th>이전</th></tr>'+
+      (c.econ_events_next_2w||[]).map(e=>`<tr><td>${esc(String(e.datetime_kst).replace('T',' ').slice(5,16))}</td><td style="text-align:left">${esc(e.title)}</td><td>${e.forecast??'–'}</td><td>${e.previous??'–'}</td></tr>`).join('')+
+      ((c.econ_events_next_2w||[]).length?'':'<tr><td colspan="4">향후 2주 일정 없음</td></tr>');
+    const earn=(c.earnings_next_2w&&c.earnings_next_2w.length)?c.earnings_next_2w:(c.earnings_all_next_dates||[]).slice(0,10);
+    $('cal-earn').innerHTML='<colgroup><col style="width:30%"><col style="width:40%"><col style="width:30%"></colgroup><tr><th>종목</th><th>다음 실적일</th><th>직전 실적일</th></tr>'+
+      earn.map(e=>`<tr><td>${esc(e.symbol)}</td><td>${esc(e.next_earnings_date||'–')}</td><td>${esc(e.last_earnings_date||'–')}</td></tr>`).join('')+
+      ((c.earnings_next_2w||[]).length?'':'<tr><td colspan="3" style="text-align:left;color:var(--mut)">향후 2주 내 실적 없음 — 위는 가장 가까운 실적일 순</td></tr>');
+  }
+  // 뉴스 (기본 한국어 번역, 영어 원문 토글 — 선택은 localStorage 유지)
+  if(news.status==='fulfilled'){
+    const n=news.value;$('news-n').textContent=n.count+'건';
+    let lang=localStorage.getItem('us-stock-news-lang')==='en'?'en':'ko';
+    const renderNews=()=>{
+      document.querySelectorAll('#news-lang button').forEach(b=>
+        b.classList.toggle('on',b.dataset.lang===lang));
+      $('news-list').innerHTML=(n.items||[]).slice(0,30).map(x=>
+        `<a href="${esc(x.link)}" target="_blank" rel="noopener"><div class="t">${(x.tickers||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join('')}${esc(lang==='ko'&&x.title_ko?x.title_ko:x.title)}</div>${(lang==='ko'?(x.summary_ko||x.summary):x.summary)?`<div class="s">${esc(lang==='ko'?(x.summary_ko||x.summary):x.summary)}</div>`:''}
+         <div class="m">${esc(x.publisher)} · ${esc(String(x.published_kst).replace('T',' ').slice(5,16))} KST</div></a>`).join('');
+    };
+    document.querySelectorAll('#news-lang button').forEach(b=>
+      b.addEventListener('click',()=>{
+        lang=b.dataset.lang;
+        localStorage.setItem('us-stock-news-lang',lang);
+        renderNews();
+      }));
+    renderNews();
+  }
+
+  // 지표 해석 엣지 (자동 계산 data_edge.json)
+  if(edge.status==='fulfilled'){
+    const e=edge.value;upd.push('판정 '+esc(e.generated_at_kst));
+    $('edge-n').textContent='자동 계산 · 가설';
+    $('edge-verdicts').innerHTML=(e.verdicts||[]).map(v=>`<div class="card">
+      <div class="kicker">오늘의 판정 · ${esc(v.symbol)}</div>
+      <h3>${esc(v.character)} <span class="regime">${esc(v.regime)}</span></h3>
+      <div class="spot">${fmt(v.spot)}</div>
+      <div class="levels">
+        <div class="lv zero"><span>제로 감마 거리</span><b>${pct(v.dist_zero_pct)}</b></div>
+        <div class="lv call"><span>콜 월 거리</span><b>${pct(v.dist_call_pct)}</b></div>
+        <div class="lv put"><span>풋 월 거리</span><b>${pct(v.dist_put_pct)}</b></div>
+      </div>
+      <div style="font-size:13.5px">${esc(v.read)}</div>
+      <div style="font-size:12.5px;color:var(--mut);margin-top:8px">근거: 순 GEX $${fmt(v.net_gex_b,1)}B/1% · 제로 감마 ${fmt(v.zero_gamma,0)} · 콜 월 ${fmt(v.call_wall,0)} · 풋 월 ${fmt(v.put_wall,0)}</div></div>`).join('');
+    $('edge-levels').innerHTML='<colgroup><col style="width:12%"><col style="width:16%"><col style="width:16%"><col style="width:14%"><col style="width:42%"></colgroup><tr><th>종목</th><th>레벨</th><th>가격</th><th>현물 대비</th><th style="text-align:left">여기서 무슨 일이 일어나나</th></tr>'+
+      (e.levels||[]).map(l=>`<tr><td>${esc(l.symbol)}</td><td style="text-align:left">${esc(l.level)}</td><td>${fmt(l.price)}</td><td class="${cls(l.dist_pct)}">${pct(l.dist_pct)}</td><td style="text-align:left;white-space:normal">${esc(l.desc)}</td></tr>`).join('');
+    const sig=(e.signals||[]).map(x=>`<div class="card"><div class="kicker">신호 조합 · 점수 ${x.score}</div>
+      <h3>${esc(x.symbol)}</h3><div style="font-size:13.5px">${x.reasons.map(r=>'· '+esc(r)).join('<br>')}</div></div>`).join('');
+    const ev=(e.events||[]).length?`<div class="card"><div class="kicker">임박 이벤트</div><h3>일정 확인</h3><div style="font-size:13.5px">${e.events.map(x=>'· '+esc(x.title)+' ('+esc(String(x.when_kst).replace('T',' ').slice(5,16))+' KST)').join('<br>')}</div></div>`:'';
+    const sec=e.top_sector?`<div class="card"><div class="kicker">상대강도 1위 섹터</div><h3>${esc(e.top_sector.symbol)} ${pct(e.top_sector.ret_20d_pct)}</h3><div style="font-size:13.5px">20일 수익률, SPY 대비 ${pct(e.top_sector.excess_pp).replace('%','%p')}. 돈이 몰리는 방향 확인용이다.</div></div>`:'';
+    $('edge-signals').innerHTML=sig+sec+ev;
+    $('edge-invalid').innerHTML='<b>무효조건:</b><br>'+(e.invalidation||[]).map(x=>'· '+esc(x)).join('<br>');
+    $('edge-disclaimer').innerHTML='<b>정직하게:</b> '+esc(e.disclaimer);
+  }else $('edge-verdicts').innerHTML='<div class="err">판정 데이터 없음</div>';
+  $('upd').innerHTML='최종 업데이트 <b>'+upd.join('</b> · <b>')+'</b>';
+})();
+</script>
+<script>
+// 2026-12-26 카리나: 조회수 — 같은 브라우저 하루 1번, 통계 페이지 분리 집계용 Abacus 카운터
+(function(){var v=document.getElementById('views-8540');if(!v)return;var d=new Date();
+var t=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+var k='bobos-views-8540-day',seen=null;try{seen=localStorage.getItem(k)}catch(e){}
+if(seen===t){v.textContent='조회수는 하루에 한 번만 셉니다';}
+else{try{localStorage.setItem(k,t)}catch(e){}
+v.innerHTML='조회수 <img alt="조회수" style="vertical-align:middle" src="https://hits.sh/bobos-us-stock-8540.svg?label=&color=16161a">';
+fetch('https://abacus.jasoncameron.dev/hit/bobos-hub-k7x9q2m4/view_8540_'+t.replace(/-/g,'')).catch(function(){});}})();
+</script>
+</body>
+</html>

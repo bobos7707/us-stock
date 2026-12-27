@@ -1,0 +1,243 @@
+{
+  "generated_at_kst": "2026-12-26T02:26:20+09:00",
+  "window_days": 14,
+  "sources": {
+    "earnings": "TradingView 공개 스캐너 earnings_release_next_date",
+    "econ": "TradingView 경제 캘린더 (US, 중요도 1 이상 또는 CPI/PPI/PCE/FOMC/고용 등 키워드)"
+  },
+  "earnings_next_2w": [],
+  "earnings_all_next_dates": [
+    {
+      "symbol": "MSFT",
+      "last_earnings_date": "2026-10-28",
+      "next_earnings_date": "2027-01-26",
+      "next_earnings_timing_code": 0
+    },
+    {
+      "symbol": "GLW",
+      "last_earnings_date": "2026-10-27",
+      "next_earnings_date": "2027-01-27",
+      "next_earnings_timing_code": -1
+    },
+    {
+      "symbol": "INTC",
+      "last_earnings_date": "2026-10-29",
+      "next_earnings_date": "2027-01-28",
+      "next_earnings_timing_code": 0
+    },
+    {
+      "symbol": "GOOGL",
+      "last_earnings_date": "2026-10-28",
+      "next_earnings_date": "2027-02-02",
+      "next_earnings_timing_code": 0
+    },
+    {
+      "symbol": "AMD",
+      "last_earnings_date": "2026-11-03",
+      "next_earnings_date": "2027-02-02",
+      "next_earnings_timing_code": 0
+    },
+    {
+      "symbol": "TSLA",
+      "last_earnings_date": "2026-10-21",
+      "next_earnings_date": "2027-02-03",
+      "next_earnings_timing_code": 0
+    },
+    {
+      "symbol": "META",
+      "last_earnings_date": "2026-10-21",
+      "next_earnings_date": "2027-02-03",
+      "next_earnings_timing_code": 0
+    },
+    {
+      "symbol": "AAPL",
+      "last_earnings_date": "2026-11-02",
+      "next_earnings_date": "2027-02-04",
+      "next_earnings_timing_code": 0
+    },
+    {
+      "symbol": "AMZN",
+      "last_earnings_date": "2026-10-29",
+      "next_earnings_date": "2027-02-04",
+      "next_earnings_timing_code": 0
+    },
+    {
+      "symbol": "LITE",
+      "last_earnings_date": "2026-11-02",
+      "next_earnings_date": "2027-02-11",
+      "next_earnings_timing_code": 0
+    },
+    {
+      "symbol": "PLTR",
+      "last_earnings_date": "2026-11-02",
+      "next_earnings_date": "2027-02-17",
+      "next_earnings_timing_code": 0
+    },
+    {
+      "symbol": "NVDA",
+      "last_earnings_date": "2026-11-17",
+      "next_earnings_date": "2027-02-24",
+      "next_earnings_timing_code": 0
+    },
+    {
+      "symbol": "AVGO",
+      "last_earnings_date": "2026-12-09",
+      "next_earnings_date": "2027-03-11",
+      "next_earnings_timing_code": 0
+    },
+    {
+      "symbol": "MRVL",
+      "last_earnings_date": "2026-12-01",
+      "next_earnings_date": "2027-03-11",
+      "next_earnings_timing_code": 0
+    },
+    {
+      "symbol": "MU",
+      "last_earnings_date": "2026-12-17",
+      "next_earnings_date": "2027-03-30",
+      "next_earnings_timing_code": 0
+    }
+  ],
+  "econ_events_next_2w": [
+    {
+      "title": "Dallas Fed Manufacturing Index",
+      "datetime_utc": "2026-12-28T15:30:00+00:00",
+      "datetime_kst": "2026-12-29T00:30+09:00",
+      "importance": 0,
+      "period": "Dec. 2026",
+      "forecast": null,
+      "previous": 6.8,
+      "unit": null,
+      "source_org": "Federal Reserve Bank of Dallas"
+    },
+    {
+      "title": "Initial Jobless Claims",
+      "datetime_utc": "2026-12-31T13:30:00+00:00",
+      "datetime_kst": "2026-12-31T22:30+09:00",
+      "importance": 0,
+      "period": "w/o Dec. 21, 2026",
+      "forecast": 190,
+      "previous": 181,
+      "unit": null,
+      "source_org": "Department of Labour"
+    },
+    {
+      "title": "JOLTs Job Openings",
+      "datetime_utc": "2027-01-05T15:00:00+00:00",
+      "datetime_kst": "2027-01-06T00:00+09:00",
+      "importance": 1,
+      "period": "Nov. 2026",
+      "forecast": 7.75,
+      "previous": 7.739,
+      "unit": null,
+      "source_org": "Bureau of Labour Statistics"
+    },
+    {
+      "title": "ISM Manufacturing Employment",
+      "datetime_utc": "2027-01-05T15:00:00+00:00",
+      "datetime_kst": "2027-01-06T00:00+09:00",
+      "importance": 0,
+      "period": "Dec. 2026",
+      "forecast": null,
+      "previous": 54.2,
+      "unit": null,
+      "source_org": "Institute for Supply Management"
+    },
+    {
+      "title": "ISM Manufacturing PMI",
+      "datetime_utc": "2027-01-05T15:00:00+00:00",
+      "datetime_kst": "2027-01-06T00:00+09:00",
+      "importance": 1,
+      "period": "Dec. 2026",
+      "forecast": 55,
+      "previous": 55.4,
+      "unit": null,
+      "source_org": "Institute for Supply Management"
+    },
+    {
+      "title": "ADP Employment Change",
+      "datetime_utc": "2027-01-06T13:15:00+00:00",
+      "datetime_kst": "2027-01-06T22:15+09:00",
+      "importance": 0,
+      "period": "Dec. 2026",
+      "forecast": 40,
+      "previous": 76,
+      "unit": null,
+      "source_org": "Automatic Data Processing, Inc."
+    },
+    {
+      "title": "Initial Jobless Claims",
+      "datetime_utc": "2027-01-07T13:30:00+00:00",
+      "datetime_kst": "2027-01-07T22:30+09:00",
+      "importance": 0,
+      "period": "w/o Dec. 28, 2026",
+      "forecast": null,
+      "previous": null,
+      "unit": null,
+      "source_org": "Department of Labour"
+    },
+    {
+      "title": "ISM Services PMI",
+      "datetime_utc": "2027-01-07T15:00:00+00:00",
+      "datetime_kst": "2027-01-08T00:00+09:00",
+      "importance": 1,
+      "period": "Dec. 2026",
+      "forecast": 55.3,
+      "previous": 55.8,
+      "unit": null,
+      "source_org": "Institute for Supply Management"
+    },
+    {
+      "title": "Non Farm Payrolls",
+      "datetime_utc": "2027-01-08T13:30:00+00:00",
+      "datetime_kst": "2027-01-08T22:30+09:00",
+      "importance": 1,
+      "period": "Dec. 2026",
+      "forecast": 70,
+      "previous": -6,
+      "unit": null,
+      "source_org": "Bureau of Labour Statistics"
+    },
+    {
+      "title": "Unemployment Rate",
+      "datetime_utc": "2027-01-08T13:30:00+00:00",
+      "datetime_kst": "2027-01-08T22:30+09:00",
+      "importance": 1,
+      "period": "Dec. 2026",
+      "forecast": 4.1,
+      "previous": 4,
+      "unit": "%",
+      "source_org": "Bureau of Labour Statistics"
+    },
+    {
+      "title": "Michigan Consumer Sentiment Prel",
+      "datetime_utc": "2027-01-08T15:00:00+00:00",
+      "datetime_kst": "2027-01-09T00:00+09:00",
+      "importance": 1,
+      "period": "Jan. 2027",
+      "forecast": 55.8,
+      "previous": 55.7,
+      "unit": null,
+      "source_org": "University of Michigan"
+    },
+    {
+      "title": "United States-NY Fed Consumer Expectation-NY Fed Inflation Expectation 1yr *",
+      "datetime_utc": "2027-01-08T16:00:00+00:00",
+      "datetime_kst": "2027-01-09T01:00+09:00",
+      "importance": 0,
+      "period": "Dec. 2026",
+      "forecast": null,
+      "previous": 3.49,
+      "unit": "%",
+      "source_org": ""
+    }
+  ],
+  "errors": [],
+  "limitations": [
+    "Nasdaq 캘린더 API(api.nasdaq.com)는 이 PC에서 연결 자체가 안 돼 사용 불가(2026-12-26 실측).",
+    "Yahoo quoteSummary(calendarEvents)는 401 Invalid Crumb로 막혀 있고, 크럼 발급 우회는 하지 않음.",
+    "BLS 일정 페이지는 403이라 CPI/고용 공식 일정 직접 확인 불가. 경제지표는 TradingView 집계값에 의존.",
+    "실적일은 TradingView 추정치일 수 있으며 기업 확정 발표와 다를 수 있음. timing_code 해석(1=장전/2=장후)은 참고용.",
+    "추측으로 채운 일정은 없음. 소스에 없으면 비어 있음."
+  ]
+}
