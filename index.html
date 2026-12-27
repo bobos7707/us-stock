@@ -271,7 +271,10 @@ function sortable(tblId,cols,rows){
 </script>
 <script>
 // 2026-12-26 카리나: 조회수 — 같은 브라우저 하루 1번, 통계 페이지 분리 집계용 Abacus 카운터
-(function(){var v=document.getElementById('views-8540');if(!v)return;var d=new Date();
+(function(){var v=document.getElementById('views-8540');if(!v)return;
+// 2026-12-28 카리나: 에이전트 방문 제외 (?agent=1 표시 저장, 헤드리스 webdriver 제외)
+try{var _q=new URLSearchParams(location.search);if(_q.get('agent')==='1')localStorage.setItem('bobos-agent','1');if(_q.get('agent')==='0')localStorage.removeItem('bobos-agent');var _agent=navigator.webdriver||localStorage.getItem('bobos-agent')==='1';}catch(e){var _agent=new URLSearchParams(location.search).get('agent')==='1';}
+if(_agent){v.textContent='조회수는 하루에 한 번만 셉니다';return;}var d=new Date();
 var t=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 var k='bobos-views-8540-day',seen=null;try{seen=localStorage.getItem(k)}catch(e){}
 if(seen===t){v.textContent='조회수는 하루에 한 번만 셉니다';}
