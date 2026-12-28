@@ -1,5 +1,5 @@
 {
-  "generated_at_kst": "2026-12-28T06:32:16+09:00",
+  "generated_at_kst": "2026-12-28T22:32:19+09:00",
   "window_days": 14,
   "sources": {
     "earnings": "TradingView 공개 스캐너 earnings_release_next_date",
@@ -149,7 +149,7 @@
       "datetime_kst": "2027-01-06T00:00+09:00",
       "importance": 1,
       "period": "Dec. 2026",
-      "forecast": 55,
+      "forecast": 55.1,
       "previous": 55.4,
       "unit": null,
       "source_org": "Institute for Supply Management"
@@ -160,7 +160,7 @@
       "datetime_kst": "2027-01-06T22:15+09:00",
       "importance": 0,
       "period": "Dec. 2026",
-      "forecast": 40,
+      "forecast": 45,
       "previous": 76,
       "unit": null,
       "source_org": "Automatic Data Processing, Inc."
@@ -182,7 +182,7 @@
       "datetime_kst": "2027-01-08T00:00+09:00",
       "importance": 1,
       "period": "Dec. 2026",
-      "forecast": 55.3,
+      "forecast": 55.2,
       "previous": 55.8,
       "unit": null,
       "source_org": "Institute for Supply Management"
@@ -193,7 +193,7 @@
       "datetime_kst": "2027-01-08T22:30+09:00",
       "importance": 1,
       "period": "Dec. 2026",
-      "forecast": 70,
+      "forecast": 67,
       "previous": -6,
       "unit": null,
       "source_org": "Bureau of Labour Statistics"
@@ -215,7 +215,7 @@
       "datetime_kst": "2027-01-09T00:00+09:00",
       "importance": 1,
       "period": "Jan. 2027",
-      "forecast": 55.8,
+      "forecast": 55,
       "previous": 55.7,
       "unit": null,
       "source_org": "University of Michigan"
