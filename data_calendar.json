@@ -1,5 +1,5 @@
 {
-  "generated_at_kst": "2026-12-30T06:32:02+09:00",
+  "generated_at_kst": "2026-12-30T22:32:06+09:00",
   "window_days": 14,
   "sources": {
     "earnings": "TradingView 공개 스캐너 earnings_release_next_date",
@@ -241,6 +241,83 @@
       "previous": 3.49,
       "unit": null,
       "source_org": "National Association of Realtors"
+    },
+    {
+      "title": "Core Inflation Rate MoM",
+      "datetime_utc": "2027-01-13T13:30:00+00:00",
+      "datetime_kst": "2027-01-13T22:30+09:00",
+      "importance": 1,
+      "period": "Dec. 2026",
+      "forecast": null,
+      "previous": 0.2,
+      "unit": "%",
+      "source_org": "Bureau of Labour Statistics"
+    },
+    {
+      "title": "Core Inflation Rate YoY",
+      "datetime_utc": "2027-01-13T13:30:00+00:00",
+      "datetime_kst": "2027-01-13T22:30+09:00",
+      "importance": 1,
+      "period": "Dec. 2026",
+      "forecast": null,
+      "previous": 2.9,
+      "unit": "%",
+      "source_org": "Bureau of Labour Statistics"
+    },
+    {
+      "title": "Inflation Rate MoM",
+      "datetime_utc": "2027-01-13T13:30:00+00:00",
+      "datetime_kst": "2027-01-13T22:30+09:00",
+      "importance": 1,
+      "period": "Dec. 2026",
+      "forecast": null,
+      "previous": -0.1,
+      "unit": "%",
+      "source_org": "Bureau of Labour Statistics"
+    },
+    {
+      "title": "CPI-W",
+      "datetime_utc": "2027-01-13T13:30:00+00:00",
+      "datetime_kst": "2027-01-13T22:30+09:00",
+      "importance": 0,
+      "period": "Dec. 2026",
+      "forecast": null,
+      "previous": 328.896,
+      "unit": null,
+      "source_org": "Bureau of Labour Statistics"
+    },
+    {
+      "title": "CPI",
+      "datetime_utc": "2027-01-13T13:30:00+00:00",
+      "datetime_kst": "2027-01-13T22:30+09:00",
+      "importance": 0,
+      "period": "Dec. 2026",
+      "forecast": null,
+      "previous": 336.04,
+      "unit": null,
+      "source_org": "Bureau of Labour Statistics"
+    },
+    {
+      "title": "Inflation Rate YoY",
+      "datetime_utc": "2027-01-13T13:30:00+00:00",
+      "datetime_kst": "2027-01-13T22:30+09:00",
+      "importance": 1,
+      "period": "Dec. 2026",
+      "forecast": null,
+      "previous": 3.7,
+      "unit": "%",
+      "source_org": "Bureau of Labour Statistics"
+    },
+    {
+      "title": "CPI seasonally adjusted",
+      "datetime_utc": "2027-01-13T13:30:00+00:00",
+      "datetime_kst": "2027-01-13T22:30+09:00",
+      "importance": 0,
+      "period": "Dec. 2026",
+      "forecast": null,
+      "previous": 337.2,
+      "unit": null,
+      "source_org": "Bureau of Labour Statistics"
     }
   ],
   "errors": [],
