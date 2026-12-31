@@ -1,5 +1,5 @@
 {
-  "generated_at_kst": "2026-12-31T22:32:03+09:00",
+  "generated_at_kst": "2026-12-31T22:52:41+09:00",
   "window_days": 14,
   "sources": {
     "earnings": "TradingView 공개 스캐너 earnings_release_next_date",
@@ -106,7 +106,7 @@
       "importance": 0,
       "period": "w/o Dec. 21, 2026",
       "forecast": 190,
-      "previous": 181,
+      "previous": 182,
       "unit": null,
       "source_org": "Department of Labour"
     },
@@ -161,7 +161,7 @@
       "importance": 0,
       "period": "w/o Dec. 28, 2026",
       "forecast": null,
-      "previous": null,
+      "previous": 188,
       "unit": null,
       "source_org": "Department of Labour"
     },
