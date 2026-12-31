@@ -73,12 +73,21 @@ tr:last-child td{border-bottom:none}
 .tag{display:inline-block;font-size:11px;border:1px solid var(--line);background:var(--chip);border-radius:999px;padding:1px 8px;color:var(--acc);font-weight:800;margin-right:4px}
 footer{margin-top:40px;border-top:1px solid var(--line);padding:16px 0 24px;color:var(--mut);font-size:13px}
 .err{color:var(--red);font-weight:700}
+
+/* [카리나 2026-12-31] 업데이트 버튼 — 기존 스타일(칩·얇은 선) 유지 */
+.refreshbtn{border:1px solid var(--line);background:var(--chip);color:var(--acc);font:inherit;font-size:13px;font-weight:800;border-radius:999px;padding:4px 14px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.refreshbtn:hover{border-color:var(--acc)}
+.refreshbtn:disabled{opacity:.55;cursor:wait}
+.refreshbtn .spin{display:inline-block}
+.refreshbtn.busy .spin{animation:refreshspin 1s linear infinite}
+@keyframes refreshspin{to{transform:rotate(360deg)}}
+#refreshStatus{font-size:12.5px;color:var(--mut);font-weight:600}
 </style>
 </head>
 <body>
 <nav class="top"><div class="in">
 <div><span class="bobos-logo"><span class="bobos-big"><span class="bobos-grad">BOBOS</span><span class="bobos-slash">/</span></span><span class="bobos-under"><span class="bobos-line"></span><span class="bobos-sys2">SYSTEMS</span></span></span><span class="bobos-sub">US STOCK</span></div>
-<div class="links"><a href="#edge">오늘의 판정</a><a href="#gamma">감마 레벨</a><a href="#rs">상대강도</a><a href="#dark">다크풀</a><a href="#cal">이벤트</a><a href="#news">뉴스</a></div>
+<div class="links"><a href="#edge">오늘의 판정</a><a href="#gamma">감마 레벨</a><a href="#rs">상대강도</a><a href="#dark">다크풀</a><a href="#cal">이벤트</a><a href="#news">뉴스</a><button type="button" class="refreshbtn" id="refreshBtn" title="데이터를 다시 수집해 화면을 갱신"><span class="spin">↻</span> 업데이트</button><span id="refreshStatus" aria-live="polite"></span></div>
 </div></nav>
 <div class="wrap">
 <header>
@@ -281,6 +290,35 @@ if(seen===t){v.textContent='조회수는 하루에 한 번만 셉니다';}
 else{try{localStorage.setItem(k,t)}catch(e){}
 v.innerHTML='조회수 <img alt="조회수" style="vertical-align:middle" src="https://hits.sh/bobos-us-stock-8540.svg?label=&color=16161a">';
 fetch('https://abacus.jasoncameron.dev/hit/bobos-hub-k7x9q2m4/view_8540_'+t.replace(/-/g,'')).catch(function(){});}})();
+</script>
+
+<script>
+/* [카리나 2026-12-31] 업데이트 버튼: 서버 POST /refresh 로 refresh.sh 재수집(약 5분), 상태 폴링 후 새로고침.
+   공개 스냅샷(GitHub Pages)에서는 서버가 없어 실패 문구만 보여준다. */
+(function(){
+  var btn=document.getElementById('refreshBtn'),st=document.getElementById('refreshStatus');
+  if(!btn)return;
+  function setBusy(b,msg){btn.disabled=b;btn.classList.toggle('busy',b);btn.lastChild.textContent=b?' 갱신 중…':' 업데이트';if(msg!=null)st.textContent=msg;}
+  function poll(){
+    fetch('/refresh-status?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(s){
+      if(s.running){st.textContent='재수집 중… '+(s.started_at||'')+' 시작 (약 5분)';setTimeout(poll,5000);}
+      else if(s.ok){st.textContent='갱신 완료 '+(s.finished_at||'')+' · 새로고침 중';setTimeout(function(){location.reload()},800);}
+      else{setBusy(false,'갱신 실패 '+(s.finished_at||'')+' — 마지막 업데이트는 위 표시 기준');}
+    }).catch(function(){setBusy(false,'상태 확인 실패 — 잠시 뒤 새로고침해봐');});
+  }
+  btn.addEventListener('click',function(){
+    setBusy(true,'재수집 요청 중…');
+    fetch('/refresh',{method:'POST',headers:{'X-Bobos-Refresh':'1'},cache:'no-store'})
+      .then(function(r){if(r.status===409){st.textContent='이미 재수집 중이야';poll();return;}
+        if(!r.ok)throw new Error(r.status);poll();})
+      .catch(function(){setBusy(false,'여기서는 갱신할 수 없어 — 테일스케일 주소에서 눌러줘');});
+  });
+  // 열었을 때 이미 재수집 중이면 표시 [카리나 2026-12-31]
+  fetch('/refresh-status?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(s){
+    if(s.running){setBusy(true,'재수집 중… '+(s.started_at||'')+' 시작');poll();}
+    else if(s.finished_at){st.textContent='마지막 수동 갱신 '+s.finished_at+(s.ok?'':' (실패)');}
+  }).catch(function(){});
+})();
 </script>
 </body>
 </html>
