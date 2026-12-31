@@ -1,5 +1,5 @@
 {
-  "generated_at_kst": "2026-12-31T21:44:54+09:00",
+  "generated_at_kst": "2026-12-31T22:32:02+09:00",
   "source": "Yahoo Finance chart API (v8/finance/chart, range=3mo, interval=1d, adjclose 우선)",
   "note": "수익률은 거래일 기준(1/5/20거래일 전 종가 대비). rank_*는 각 그룹 내 순위(1=최강). 배열은 20일 수익률 내림차순.",
   "sectors": [

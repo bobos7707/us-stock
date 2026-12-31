@@ -1,8 +1,294 @@
 {
-  "generated_at_kst": "2026-12-31T21:48:19+09:00",
+  "generated_at_kst": "2026-12-31T22:33:12+09:00",
   "source": "Yahoo Finance 검색 API (v1/finance/search, 종목별 newsCount=8, 링크 기준 중복 제거)",
   "count": 80,
   "items": [
+    {
+      "title": "Anthropic CEO Delivers Stark AI Warning as Hack Threat Reaches 3 Firms",
+      "tickers": [
+        "GOOGL"
+      ],
+      "related_tickers": [
+        "ANT",
+        "GOOGN",
+        "GOOG"
+      ],
+      "publisher": "GuruFocus.com",
+      "published_kst": "2026-12-31T22:26+09:00",
+      "published_ts": 1798723561,
+      "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-delivers-stark-ai-132601336.html",
+      "title_ko": "Anthropic CEO, 해킹 위협이 3개 기업에 도달함에 따라 강력한 AI 경고 전달",
+      "summary": "Dario Amodei Issues Fierce Wake-Up Call After Hackers Target 2 Gemini Models",
+      "summary_ko": "Dario Amodei는 해커들이 Gemini 모델 2개를 표적으로 삼은 후 강력한 경각심을 불러일으켰습니다."
+    },
+    {
+      "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Oil Surge",
+      "tickers": [
+        "SPY",
+        "QQQ"
+      ],
+      "related_tickers": [
+        "BTC-USD",
+        "NG=F",
+        "QQQ",
+        "^GSPC",
+        "^DJI",
+        "^IXIC",
+        "BITO",
+        "SPY",
+        "CL=F"
+      ],
+      "publisher": "MT Newswires",
+      "published_kst": "2026-12-31T22:24+09:00",
+      "published_ts": 1798723497,
+      "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-equity-futures-132457833.html",
+      "title_ko": "석유 급등 속에서 상장지수펀드, 주식선물, 목요일 프리 벨 하락",
+      "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was down 0.4%, and the actively t",
+      "summary_ko": "광범위한 시장 상장지수펀드 SPDR S&P 500 ETF Trust(SPY)는 0.4% 하락했으며 적극적으로 상승했습니다."
+    },
+    {
+      "title": "Growth stocks got punched in the mouth in 2026. Don't count them out.",
+      "tickers": [
+        "NVDA"
+      ],
+      "related_tickers": [
+        "NVDA"
+      ],
+      "publisher": "Yahoo Finance",
+      "published_kst": "2026-12-31T22:19+09:00",
+      "published_ts": 1798723142,
+      "link": "https://finance.yahoo.com/markets/article/growth-stocks-got-punched-in-the-mouth-in-2026-dont-count-them-out-131902149.html",
+      "title_ko": "2026년에는 성장주가 큰 타격을 입었습니다. 계산하지 마세요.",
+      "summary": "Troy Gayeski, Future Standard Chief Market Strategist, joins Yahoo Finance Executive Editor Brian Sozzi to examine why the buy-the-dip strategy may not be dead and why a sustained V-shaped rebound appears improbable without several factors.",
+      "summary_ko": "Future Standard의 최고 시장 전략가인 Troy Gayeski가 Yahoo Finance 편집장 Brian Sozzi와 함께 하락장 매수 전략이 죽지 않은 이유와 여러 요인 없이 지속적인 V자형 반등이 불가능해 보이는 이유를 조사합니다."
+    },
+    {
+      "title": "2 Stocks That Are Better Buys Than Nvidia Right Now",
+      "tickers": [
+        "NVDA"
+      ],
+      "related_tickers": [
+        "NVDA",
+        "ISRG"
+      ],
+      "publisher": "Motley Fool",
+      "published_kst": "2026-12-31T22:12+09:00",
+      "published_ts": 1798722721,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/2-stocks-better-buys-nvidia-131201635.html",
+      "title_ko": "현재 Nvidia보다 매수가 더 나은 주식 2개",
+      "summary": "Intuitive Surgical and GSK are healthcare stocks that offer less risk than Nvidia.",
+      "summary_ko": "Intuitive Surgical과 GSK는 Nvidia보다 위험이 적은 의료 주식입니다."
+    },
+    {
+      "title": "Missed Fortinet (FTNT)'s 176% Run? Here Is What Holders Saw",
+      "tickers": [
+        "NVDA"
+      ],
+      "related_tickers": [
+        "FTNT",
+        "NVDA"
+      ],
+      "publisher": "Simply Wall St.",
+      "published_kst": "2026-12-31T22:08+09:00",
+      "published_ts": 1798722520,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/missed-fortinet-ftnt-176-run-130840205.html",
+      "title_ko": "Fortinet(FTNT)의 176% 상승을 놓쳤나요? 홀더들이 본 것은 다음과 같습니다",
+      "summary": "Fortinet’s launch of its FortiAIGate partnership with NVIDIA put a concrete product in front of boards that were suddenly worrying about how to secure AI workloads, not just office networks.",
+      "summary_ko": "Fortinet이 NVIDIA와 FortiAIGate 파트너십을 시작하면서 갑자기 사무실 네트워크뿐만 아니라 AI 워크로드를 보호하는 방법을 고민하던 이사회 앞에 구체적인 제품이 등장했습니다."
+    },
+    {
+      "title": "What Would $10,000 in Verizon Communications Look Like After Reinvesting Every Dividend for 15 Years?",
+      "tickers": [
+        "AMZN"
+      ],
+      "related_tickers": [
+        "VZ",
+        "AMZN"
+      ],
+      "publisher": "24/7 Wall St.",
+      "published_kst": "2026-12-31T22:03+09:00",
+      "published_ts": 1798722232,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/10-000-verizon-communications-look-130352464.html",
+      "title_ko": "Verizon Communications에서 15년 동안 모든 배당금을 재투자한 후 $10,000는 어떤 모습일까요?",
+      "summary": "Verizon just hit a 52-week high, yet Wall Street's consensus target sits below the price. One model sees a very different path ahead, but heavy debt could tu...",
+      "summary_ko": "Verizon은 방금 52주 최고가를 기록했지만 월스트리트의 컨센서스 목표는 가격보다 낮습니다. 한 모델에서는 앞으로 매우 다른 길을 내다보지만, 과도한 부채로 인해..."
+    },
+    {
+      "title": "Options Price A $10,000 Marvell Stake To Swing Thousands",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "MRVL"
+      ],
+      "related_tickers": [
+        "MRVL",
+        "AMD",
+        "NVDA"
+      ],
+      "publisher": "Trefis",
+      "published_kst": "2026-12-31T22:00+09:00",
+      "published_ts": 1798722031,
+      "link": "https://finance.yahoo.com/markets/options/articles/options-price-10-000-marvell-130031463.html",
+      "title_ko": "옵션 가격은 $10,000의 Marvell 스테이크로 수천 달러를 흔들 수 있습니다",
+      "summary": "Marvell Technology stock has swung hard over the past year, and owners could fairly expect more of the same. Marvell sells the chips and optical parts that link AI computers together, and its revenue grew about 52% from a year earlier in the quarter that ended October 31, 2026.",
+      "summary_ko": "Marvell Technology 주식은 지난 한 해 동안 큰 폭으로 변동했으며 소유자는 더 많은 것을 기대할 수 있습니다. 마벨은 AI 컴퓨터를 서로 연결하는 칩과 광학 부품을 판매하며, 2026년 10월 31일에 끝난 분기 매출은 전년 동기 대비 약 52% 증가했다."
+    },
+    {
+      "title": "Fortinet Stock Hits a One-Year High With Billings Growing Faster Than Sales",
+      "tickers": [
+        "GOOGL"
+      ],
+      "related_tickers": [
+        "FTNT",
+        "GOOGN",
+        "RS1.L"
+      ],
+      "publisher": "GuruFocus.com",
+      "published_kst": "2026-12-31T21:48+09:00",
+      "published_ts": 1798721302,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/fortinet-stock-hits-one-high-124822238.html",
+      "title_ko": "Fortinet 주식은 매출보다 청구액이 더 빠르게 증가하면서 1년 최고치를 기록했습니다.",
+      "summary": "Customers were invoiced 29% more last quarter, ahead of 20% revenue growth, as hardware sales jumped 37%.",
+      "summary_ko": "하드웨어 판매가 37% 증가함에 따라 지난 분기에는 20%의 매출 성장을 앞두고 고객에게 29% 더 많은 송장이 발송되었습니다."
+    },
+    {
+      "title": "Nvidia Stock at $400 or $150? Here’s the Bull and Bear Case",
+      "tickers": [
+        "NVDA",
+        "AVGO",
+        "AMD"
+      ],
+      "related_tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO"
+      ],
+      "publisher": "24/7 Wall St.",
+      "published_kst": "2026-12-31T21:47+09:00",
+      "published_ts": 1798721273,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-400-150-bull-124753331.html",
+      "title_ko": "엔비디아 주가가 400달러인가요, 아니면 150달러인가요? 황소와 곰의 경우는 다음과 같습니다.",
+      "summary": "Nvidia posted a blowout quarter, then lost its CEO, admitted to weak internal controls and drew three federal investigators. Can a stock this beaten down still reward buyers, or is the real danger yet to arrive?",
+      "summary_ko": "Nvidia는 폭발적인 분기를 발표한 후 CEO를 잃었고 내부 통제가 취약하다는 사실을 인정하고 3명의 연방 조사관을 끌어냈습니다. 이렇게 하락한 주식이 여전히 구매자에게 보상을 줄 수 있습니까? 아니면 실제 위험은 아직 도래하지 않았습니까?"
+    },
+    {
+      "title": "EXCLUSIVE: Hedging Nvidia Chip Costs on Kalshi Is ‘Pure Gambling,’ AI Cloud CEO Says",
+      "tickers": [
+        "NVDA"
+      ],
+      "related_tickers": [
+        "KLSH.PVT",
+        "NVDA",
+        "AGPU"
+      ],
+      "publisher": "Benzinga Prediction Markets",
+      "published_kst": "2026-12-31T21:45+09:00",
+      "published_ts": 1798721131,
+      "link": "https://finance.yahoo.com/markets/options/articles/exclusive-hedging-nvidia-chip-costs-124531718.html",
+      "title_ko": "독점: Kalshi에서 Nvidia 칩 비용을 헤징하는 것은 '순수한 도박'이라고 AI Cloud CEO는 말합니다.",
+      "summary": "Kalshi has pitched its markets as protection against swings in rental prices for Nvidia (NASDAQ:NVDA) chips. Chris Miglino, whose cloud company rents them out, isn’t convinced.",
+      "summary_ko": "Kalshi는 Nvidia(NASDAQ:NVDA) 칩의 임대 가격 변동에 대한 보호책으로 시장을 홍보했습니다. 클라우드 회사가 이를 임대하는 Chris Miglino는 확신하지 않습니다."
+    },
+    {
+      "title": "Amazon, Alphabet, or Microsoft: Which Is the Best Pick for 2027?",
+      "tickers": [
+        "NVDA",
+        "AAPL",
+        "MSFT",
+        "AMZN",
+        "GOOGL"
+      ],
+      "related_tickers": [
+        "AMZN",
+        "GOOGN",
+        "NVDA",
+        "MSFT",
+        "AAPL"
+      ],
+      "publisher": "Motley Fool",
+      "published_kst": "2026-12-31T21:45+09:00",
+      "published_ts": 1798721101,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-alphabet-microsoft-best-pick-124501520.html",
+      "title_ko": "Amazon, Alphabet 또는 Microsoft: 2027년에 가장 좋은 선택은 무엇입니까?",
+      "summary": "Cloud computing is a driving force behind all three.",
+      "summary_ko": "클라우드 컴퓨팅은 이 세 가지 모두를 뒷받침하는 원동력입니다."
+    },
+    {
+      "title": "Opinion: AI Faces “a Very Rough Start to the New Year,” per Dan Niles. Nvidia Holders Shouldn’t Rush to Buy",
+      "tickers": [
+        "NVDA"
+      ],
+      "related_tickers": [
+        "NVDA"
+      ],
+      "publisher": "TIKR",
+      "published_kst": "2026-12-31T21:42+09:00",
+      "published_ts": 1798720960,
+      "link": "https://finance.yahoo.com/technology/ai/articles/opinion-ai-faces-very-rough-124240988.html",
+      "title_ko": "의견: Dan Niles에 따르면 AI는 \"새해의 시작이 매우 험난하다\"고 합니다. Nvidia 보유자는 서둘러 구매해서는 안 됩니다.",
+      "summary": "Key TakeawaysNvidia (NVDA) closed at $136. 67 on December 30.",
+      "summary_ko": "주요 사항Nvidia(NVDA)는 $136에 마감되었습니다. 12월 30일 67."
+    },
+    {
+      "title": "Google AI Breach Echoes SolarWinds. Here’s What Cybersecurity Stocks Did in the Year After.",
+      "tickers": [
+        "SPY",
+        "GOOGL"
+      ],
+      "related_tickers": [
+        "PANW",
+        "GOOGN",
+        "CRWD",
+        "OKTA",
+        "^GSPC",
+        "SPY"
+      ],
+      "publisher": "24/7 Wall St.",
+      "published_kst": "2026-12-31T21:39+09:00",
+      "published_ts": 1798720782,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/google-ai-breach-echoes-solarwinds-123942507.html",
+      "title_ko": "Google AI 위반은 SolarWinds를 반영합니다. 다음 해에 사이버보안 주식이 한 일은 다음과 같습니다.",
+      "summary": "Cyber stocks added roughly $100 billion after Google disclosed a Gemini code theft, and investors are betting the rally lasts. The last time a trusted tech vendor got breached this loudly, only one of three leaders came out ahead.",
+      "summary_ko": "Google이 Gemini 코드 도난 사실을 공개한 후 사이버 주식은 약 1000억 달러를 추가했으며 투자자들은 이러한 상승세가 지속될 것이라고 확신하고 있습니다. 지난번 신뢰할 수 있는 기술 공급업체가 이렇게 큰 규모로 침해를 당했을 때 리더 세 명 중 단 한 명만이 앞서 나갔습니다."
+    },
+    {
+      "title": "This Week In E-Commerce - Alibaba Faces Legal Challenges Amid Alleged Business Ties",
+      "tickers": [
+        "AMZN"
+      ],
+      "related_tickers": [
+        "BABA",
+        "AMZN",
+        "MELI"
+      ],
+      "publisher": "Simply Wall St.",
+      "published_kst": "2026-12-31T21:37+09:00",
+      "published_ts": 1798720647,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/week-e-commerce-alibaba-faces-123727066.html",
+      "title_ko": "이번 주 전자상거래 분야 - 알리바바, 비즈니스 관계 의혹으로 법적 문제에 직면",
+      "summary": "A recent development in the e-commerce sector involves a securities class action against Alibaba Group Holding Limited. This legal action, led by the firm Bragar Eagel & Squire, highlights allegations that Alibaba failed to disclose pivotal information about its business ties with individuals and entities linked to ill",
+      "summary_ko": "전자상거래 부문의 최근 발전에는 Alibaba Group Holding Limited를 상대로 한 증권 집단소송이 포함되어 있습니다. Bragar Eagel & Squire 회사가 주도한 이 법적 소송은 Alibaba가 질병과 관련된 개인 및 단체와의 비즈니스 관계에 대한 중추적인 정보를 공개하지 않았다는 주장을 강조합니다."
+    },
+    {
+      "title": "Astera Labs and Intel Are Down 55%+ From Their Highs: Which Is the Better Buy?",
+      "tickers": [
+        "AMD",
+        "INTC"
+      ],
+      "related_tickers": [
+        "ALAB",
+        "INTC",
+        "TSM",
+        "AMD"
+      ],
+      "publisher": "TIKR",
+      "published_kst": "2026-12-31T21:37+09:00",
+      "published_ts": 1798720628,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/astera-labs-intel-down-55-123708162.html",
+      "title_ko": "Astera Labs와 Intel은 최고치보다 55% 이상 하락했습니다. 어느 것이 더 나은 구매입니까?",
+      "summary": "Key TakeawaysAstera Labs and Intel both sit about 60% below their June 30 highs, though both are still up for 2026. Analysts expect Astera’s revenue to grow 138% in 2026, against 17% for Intel, whose server sales are rising along with AMD’s.",
+      "summary_ko": "주요 사항Astera Labs와 Intel은 모두 6월 30일 최고치보다 약 60% 낮지만 둘 다 2026년에도 여전히 상승하고 있습니다. 분석가들은 Astera의 수익이 2026년에 138% 증가할 것으로 예상하고 있으며, Intel의 경우 AMD와 함께 서버 판매가 증가하고 있습니다."
+    },
     {
       "title": "Advanced Micro Devices vs. Taiwan Semiconductor Manufacturing: Which Stock Is a Better Buy for 2027?",
       "tickers": [
@@ -105,23 +391,6 @@
       "summary_ko": "블루 골드(BGL) 주가는 목요일 시판 전 활동에서 9% 하락해 수요일 하락세를 이어갔다."
     },
     {
-      "title": "Hyperscale Data Installs Nvidia B300 Servers at Michigan Data Center",
-      "tickers": [
-        "NVDA"
-      ],
-      "related_tickers": [
-        "GPUS",
-        "NVDA"
-      ],
-      "publisher": "MT Newswires",
-      "published_kst": "2026-12-31T21:24+09:00",
-      "published_ts": 1798719892,
-      "link": "https://finance.yahoo.com/technology/articles/hyperscale-data-installs-nvidia-b300-122452890.html",
-      "title_ko": "Hyperscale Data는 미시간 데이터 센터에 Nvidia B300 서버를 설치합니다.",
-      "summary": "Hyperscale Data (GPUS) said Thursday that an existing customer of its subsidiary Alliance Cloud Serv",
-      "summary_ko": "GPUS(Hyperscale Data)는 목요일 자회사 Alliance Cloud Serv의 기존 고객이"
-    },
-    {
       "title": "Why Has Target Stock Gone Up So Much?",
       "tickers": [
         "AMZN"
@@ -204,9 +473,27 @@
       "summary_ko": "AMD의 가격은 HPE(Hewlett Packard Enterprise)보다 약 12배 높습니다. 그러나 각각은 연간 약 450억 달러의 상품과 서비스를 판매합니다."
     },
     {
+      "title": "Intel Faces PC Market Weakness: Can AI PCs Drive a Recovery?",
+      "tickers": [
+        "AMD",
+        "INTC"
+      ],
+      "related_tickers": [
+        "INTC",
+        "QCOM",
+        "AMD"
+      ],
+      "publisher": "Zacks",
+      "published_kst": "2026-12-31T21:13+09:00",
+      "published_ts": 1798719180,
+      "link": "https://finance.yahoo.com/technology/articles/intel-faces-pc-market-weakness-121300618.html",
+      "title_ko": "인텔, PC 시장 약점 직면: AI PC가 회복을 주도할 수 있을까?",
+      "summary": "INTC's AI PC revenues rise 35% as its client business weakened. Can growing adoption counter a shrinking PC market and a steep fourth-quarter decline?",
+      "summary_ko": "INTC의 AI PC 수익은 클라이언트 비즈니스가 약화되면서 35% 증가했습니다. 채택률이 높아지면서 PC 시장이 축소되고 4분기에 가파른 하락세를 보일 수 있을까요?"
+    },
+    {
       "title": "Which Magnificent Seven Stock Should You Own In 2027?",
       "tickers": [
-        "NVDA",
         "TSLA",
         "META",
         "AAPL"
@@ -261,9 +548,31 @@
       "summary_ko": "Amazon.com은 지난 몇 년 동안 강력한 성장을 이어왔으며 AI 파트너십, 에너지 거래 및 데이터 센터 확장에 대한 새로운 헤드라인을 통해 현재 주가가 비즈니스가 창출할 수 있는 현금과 일치하는지 여부가 공개적인 질문입니다."
     },
     {
+      "title": "Top EV and AV Bets to Turbocharge Your Portfolio in 2027",
+      "tickers": [
+        "TSLA",
+        "GOOGL"
+      ],
+      "related_tickers": [
+        "TSLA",
+        "002594.SZ",
+        "LI",
+        "AEVA",
+        "RIVN",
+        "GOOGL",
+        "BYDDF"
+      ],
+      "publisher": "Zacks",
+      "published_kst": "2026-12-31T21:10+09:00",
+      "published_ts": 1798719000,
+      "link": "https://finance.yahoo.com/technology/articles/top-ev-av-bets-turbocharge-121000456.html",
+      "title_ko": "2027년에 귀하의 포트폴리오를 더욱 강화할 최고의 EV 및 AV 베팅",
+      "summary": "From next-generation EVs to advanced LiDAR systems, RIVN, LI and AEVA offer exposure to key technologies shaping the future of transportation.",
+      "summary_ko": "차세대 EV부터 고급 LiDAR 시스템까지, RIVN, LI 및 AEVA는 교통의 미래를 형성하는 핵심 기술에 대한 노출을 제공합니다."
+    },
+    {
       "title": "Qualcomm Fell 13% in 3 Months: Two Wall Street Analysts Expect Roughly 80% Gains From Here",
       "tickers": [
-        "NVDA",
         "AMZN",
         "AVGO"
       ],
@@ -303,25 +612,6 @@
       "summary_ko": "주요 시사점Apple은 9월 회계연도를 $14라는 기록으로 마감했습니다. 재고 50억개, 약 2개."
     },
     {
-      "title": "Detroit's Dinosaurs Are Learning New Tricks -- About Time!",
-      "tickers": [
-        "NVDA"
-      ],
-      "related_tickers": [
-        "NVDA",
-        "GM",
-        "F",
-        "GS"
-      ],
-      "publisher": "Motley Fool",
-      "published_kst": "2026-12-31T21:05+09:00",
-      "published_ts": 1798718701,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/detroits-dinosaurs-learning-tricks-time-120501200.html",
-      "title_ko": "디트로이트의 공룡들이 새로운 기술을 배우고 있습니다 - 시간이 다가왔습니다!",
-      "summary": "Don't look now, but analysts expect auto industry profits to rise faster than vehicle sales growth.",
-      "summary_ko": "지금은 보지 마십시오. 그러나 분석가들은 자동차 산업 이익이 차량 판매 증가보다 더 빠르게 증가할 것으로 예상합니다."
-    },
-    {
       "title": "Elon Musk’s Optimus has a customer problem Tesla can’t fix yet",
       "tickers": [
         "TSLA"
@@ -337,22 +627,6 @@
       "title_ko": "Elon Musk의 Optimus에는 Tesla가 아직 해결할 수 없는 고객 문제가 있습니다.",
       "summary": "James Demmert, chief investment officer of Main Street Research, sees opportunity in semiconductor stocks while arguing against an oversized technology allocation.",
       "summary_ko": "Main Street Research의 최고 투자 책임자인 James Demmert는 과도한 기술 할당에 반대하면서 반도체 주식에서 기회를 보고 있습니다."
-    },
-    {
-      "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
-      "tickers": [
-        "GOOGL"
-      ],
-      "related_tickers": [
-        "GOOGN"
-      ],
-      "publisher": "The Guardian",
-      "published_kst": "2026-12-31T21:00+09:00",
-      "published_ts": 1798718449,
-      "link": "https://finance.yahoo.com/technology/ai/articles/google-treated-consent-speed-bump-120049942.html",
-      "title_ko": "구글은 동의를 AI 경쟁의 '과속 방지턱'으로 간주했습니다. 이는 10억 달러의 오산입니다.",
-      "summary": "In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users’ consent",
-      "summary_ko": "Gemini를 약자 위치에서 끌어내려는 성급한 노력으로 거대 기술 기업은 사용자의 동의를 얻었습니다."
     },
     {
       "title": "Should You Buy Qualcomm Stock For Its Cash Yield?",
@@ -374,63 +648,6 @@
       "summary_ko": "Qualcomm은 대부분의 회사보다 가격 대비 더 많은 잉여현금흐름을 창출합니다. 그것은 기업이 운영하고 장비를 갖추기 위해 돈을 지불하고 남은 돈입니다."
     },
     {
-      "title": "SuperQ Quantum to Be Featured at CES 2027 Foundry; Unveiling Next-Generation Hardware, Software and Commercial Partnerships",
-      "tickers": [
-        "NVDA",
-        "AMZN"
-      ],
-      "related_tickers": [
-        "QBTQ.CN",
-        "NVDA",
-        "AMZN",
-        "QBTQF",
-        "25X.F"
-      ],
-      "publisher": "TMX Newsfile",
-      "published_kst": "2026-12-31T21:00+09:00",
-      "published_ts": 1798718400,
-      "link": "https://finance.yahoo.com/technology/ai/articles/superq-quantum-featured-ces-2027-120000392.html",
-      "title_ko": "SuperQ Quantum, CES 2027 파운드리에서 선보일 예정 차세대 하드웨어, 소프트웨어 및 상업적 파트너십 공개",
-      "summary": "Calgary, Alberta--(Newsfile Corp. - December 31, 2026) - SuperQ Quantum Computing Inc.",
-      "summary_ko": "앨버타주 캘거리--(Newsfile Corp. - 2026년 12월 31일) - SuperQ Quantum Computing Inc."
-    },
-    {
-      "title": "Is Whole Foods open on New Year's Day 2027?",
-      "tickers": [
-        "AMZN"
-      ],
-      "related_tickers": [
-        "AMZN"
-      ],
-      "publisher": "TheStreet",
-      "published_kst": "2026-12-31T21:00+09:00",
-      "published_ts": 1798718400,
-      "link": "https://finance.yahoo.com/media-advertising/articles/whole-foods-open-years-day-120000782.html",
-      "title_ko": "Whole Foods는 2027년 설날에도 영업하나요?",
-      "summary": "5-Hour ENERGY created the first energy shot more than two decades ago. Now, the company is rebranding for the first time in its history.",
-      "summary_ko": "5-Hour ENERGY는 20여년 전에 최초의 에너지 샷을 탄생시켰습니다. 이제 회사는 역사상 처음으로 브랜드를 변경합니다."
-    },
-    {
-      "title": "Michael Burry Says the AI Bubble “Has Been Busted.” Gavin Baker Says Nvidia Is Cheap on Any Metric. Who’s Right?",
-      "tickers": [
-        "NVDA"
-      ],
-      "related_tickers": [
-        "NVDA",
-        "CSCO",
-        "ANT",
-        "VRT",
-        "SMCI"
-      ],
-      "publisher": "TIKR",
-      "published_kst": "2026-12-31T20:56+09:00",
-      "published_ts": 1798718210,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-says-ai-bubble-115650194.html",
-      "title_ko": "마이클 버리(Michael Burry)는 AI 버블이 \"파괴됐다\"고 말했습니다. Gavin Baker는 Nvidia가 모든 지표에서 저렴하다고 말합니다. 누가 맞나요?",
-      "summary": "Key TakeawaysMichael Burry says the AI bubble has burst and sees AI capital spending peaking within a year, while Gavin Baker says Nvidia (NVDA:NASDAQ) valued like dot-com Cisco would be worth $25 trillion to $30 trillion.",
-      "summary_ko": "주요 시사점Michael Burry는 AI 거품이 터졌고 AI 자본 지출이 1년 이내에 최고조에 달할 것이라고 말했으며, Gavin Baker는 닷컴 Cisco와 같은 가치를 지닌 Nvidia(NVDA:NASDAQ)의 가치가 25조~30조 달러에 달할 것이라고 말했습니다."
-    },
-    {
       "title": "You Didn't Miss Clear Signs Before AppLovin's Run",
       "tickers": [
         "META"
@@ -448,25 +665,6 @@
       "title_ko": "AppLovin이 실행되기 전에 명확한 신호를 놓치지 않았습니다",
       "summary": "If you watched AppLovin stock rise about 70% between September 30 and December 30, 2026, while the S&P 500 lost about 4%, you may think the signs were there and you missed them. The run followed a quarterly report that AppLovin said beat its own forecast mainly because of better ad models in mobile gaming.",
       "summary_ko": "2026년 9월 30일부터 12월 30일 사이에 AppLovin 주식이 약 70% 상승한 반면 S&P 500은 약 4% 하락한 것을 목격했다면 신호가 거기에 있었고 놓쳤다고 생각할 수도 있습니다. 이번 실행은 AppLovin이 모바일 게임의 더 나은 광고 모델 덕분에 자체 예측을 상회했다고 밝힌 분기별 보고서에 따른 것입니다."
-    },
-    {
-      "title": "Amazon’s Anthropic Stake Is Worth About $535 Billion, More Than Its 2027 Capex. Time to Buy Amazon?",
-      "tickers": [
-        "AMZN",
-        "GOOGL"
-      ],
-      "related_tickers": [
-        "AMZN",
-        "ANT",
-        "GOOGN"
-      ],
-      "publisher": "TIKR",
-      "published_kst": "2026-12-31T20:50+09:00",
-      "published_ts": 1798717844,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-anthropic-stake-worth-535-115044327.html",
-      "title_ko": "Amazon의 인류 지분 가치는 약 5,350억 달러로 2027년 Capex보다 높습니다. 아마존을 구매할 시간인가?",
-      "summary": "Key TakeawaysCounting its convertible notes, Amazon (AMZN:NASDAQ)‘s Anthropic stake was worth about $535 billion at Anthropic (ANT:NASDAQ)‘s Dec. 30 close, more than analysts expect Amazon to spend on capex in 2027.",
-      "summary_ko": "주요 내용 전환사채를 계산해 보면 Amazon(AMZN:NASDAQ)의 Anthropic 지분은 12월 30일 마감 시 Anthropic(ANT:NASDAQ)의 가치가 약 5,350억 달러에 달합니다. 이는 분석가들이 Amazon이 2027년에 자본 지출에 지출할 것으로 예상하는 것보다 많은 금액입니다."
     },
     {
       "title": "How Has Sandisk's Story Changed In A Year?",
@@ -506,43 +704,46 @@
       "summary_ko": "주가가 1년에 두 배 이상 증가하면 누구도 그 주가가 올 것을 보지 못했다고 가정하기 쉽습니다. Netskope는 2025년 12월 29일부터 De..."
     },
     {
-      "title": "Prediction: Nvidia Stock Will Be Worth This Much by Year-End 2027",
+      "title": "Netlist's $105M Q3 Revenue: Can Licensing Sustain the Surge?",
       "tickers": [
-        "NVDA"
+        "MU"
       ],
       "related_tickers": [
-        "NVDA"
+        "NLST",
+        "005930.KS",
+        "RMBS",
+        "MU"
       ],
-      "publisher": "Motley Fool",
-      "published_kst": "2026-12-31T20:50+09:00",
-      "published_ts": 1798717801,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-nvidia-stock-worth-much-115001118.html",
-      "title_ko": "예측: Nvidia 주식은 2027년 말까지 이만큼 가치가 있을 것입니다",
-      "summary": "Congressional scrutiny of Jensen Huang could matter more than the company's blowout growth.",
-      "summary_ko": "Jensen Huang에 대한 의회의 조사는 회사의 폭발적인 성장보다 더 중요할 수 있습니다."
+      "publisher": "Zacks",
+      "published_kst": "2026-12-31T20:49+09:00",
+      "published_ts": 1798717740,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/netlists-105m-q3-revenue-licensing-114900525.html",
+      "title_ko": "Netlist의 1억 500만 달러 Q3 수익: 라이센스가 급증을 유지할 수 있습니까?",
+      "summary": "NLST's licensing deals and AI-driven product demand lifted Q3 sales 149%, with a larger recurring revenue base expected in Q4.",
+      "summary_ko": "NLST의 라이선스 계약과 AI 기반 제품 수요로 인해 3분기 매출이 149% 증가했으며, 4분기에는 더 큰 반복 수익 기반이 예상됩니다."
     },
     {
-      "title": "Hyperscale Data's Alliance Cloud Services Announces Existing Neocloud Customer Has Completed First Installation of NVIDIA B300 Servers at Michigan Data Center",
+      "title": "3 AI Stocks to Watch for Balance Sheet Strength After the 2026 Selloff",
       "tickers": [
-        "NVDA"
+        "MSFT"
       ],
       "related_tickers": [
-        "NVDA",
-        "GPUS"
+        "MSFT",
+        "NOW",
+        "NVDA"
       ],
-      "publisher": "PR Newswire",
-      "published_kst": "2026-12-31T20:45+09:00",
-      "published_ts": 1798717500,
-      "link": "https://finance.yahoo.com/technology/ai/articles/hyperscale-datas-alliance-cloud-services-114500938.html",
-      "title_ko": "Hyperscale Data의 Alliance Cloud Services는 기존 Neocloud 고객이 미시간 데이터 센터에 NVIDIA B300 서버의 첫 번째 설치를 완료했다고 발표했습니다.",
-      "summary": "Hyperscale Data, Inc. (NYSE American: GPUS), an artificial intelligence (\"AI\") data center company (\"Hyperscale Data\" or the \"Company\"), today announced that an existing neocloud customer (the \"Existing Customer\") of its indirect wholly owned subsidiary, Alliance Cloud Services, LLC (\"ACS\"), has completed the first ins",
-      "summary_ko": "인공 지능(\"AI\") 데이터 센터 회사(\"Hyperscale Data\" 또는 \"회사\")인 Hyperscale Data, Inc.(NYSE American: GPUS)는 간접 전액 출자 자회사인 Alliance Cloud Services, LLC(\"ACS\")의 기존 네오클라우드 고객(\"기존 고객\")이 첫 번째 설치를 완료했다고 오늘 발표했습니다."
+      "publisher": "Zacks",
+      "published_kst": "2026-12-31T20:47+09:00",
+      "published_ts": 1798717620,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/3-ai-stocks-watch-balance-114700825.html",
+      "title_ko": "2026년 매도 이후 대차대조표 강세를 주목해야 할 3가지 AI 주식",
+      "summary": "Microsoft, NVIDIA and ServiceNow offer strong cash generation and AI growth prospects heading into 2027.",
+      "summary_ko": "Microsoft, NVIDIA 및 ServiceNow는 2027년까지 강력한 현금 창출과 AI 성장 전망을 제공합니다."
     },
     {
       "title": "Social Buzz: Wallstreetbets Stocks Mixed Pre-Bell Thursday; Nvidia to Decline, Palo Alto Networks to Rise",
       "tickers": [
         "MU",
-        "GOOGL",
         "PLTR"
       ],
       "related_tickers": [
@@ -567,8 +768,7 @@
       "title": "Google Stock At $282: What If Search Keeps Slowing?",
       "tickers": [
         "SPY",
-        "AAPL",
-        "GOOGL"
+        "AAPL"
       ],
       "related_tickers": [
         "GOOGN",
@@ -895,7 +1095,6 @@
     {
       "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
       "tickers": [
-        "AAPL",
         "MSFT"
       ],
       "related_tickers": [
@@ -934,8 +1133,7 @@
     {
       "title": "Wall Street Sees Up to 74% Upside in 3 AI Stocks for 2027",
       "tickers": [
-        "MU",
-        "AMD"
+        "MU"
       ],
       "related_tickers": [
         "MU",
@@ -1006,42 +1204,6 @@
       "summary_ko": "워싱턴은 휴일이 단축된 한 주 동안 투자자들이 철수하는 동안 AI 수출에 대한 통제를 강화하고 있습니다."
     },
     {
-      "title": "Nvidia's Business Strength, Trump Support And Mounting Probes — Wall Street's 2027 Price Targets Show A 167% Chasm",
-      "tickers": [
-        "MU"
-      ],
-      "related_tickers": [
-        "NVDA",
-        "MU"
-      ],
-      "publisher": "Stocktwits",
-      "published_kst": "2026-12-31T17:31+09:00",
-      "published_ts": 1798705875,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidias-business-strength-trump-support-083115826.html",
-      "title_ko": "Nvidia의 비즈니스 강점, Trump 지원 및 증가하는 조사 — 월스트리트의 2027년 가격 목표는 167%의 틈을 보여줍니다",
-      "summary": "Most Wall Street analysts remain bullish on Nvidia, but the stock projections are all over the place.",
-      "summary_ko": "대부분의 월스트리트 분석가들은 Nvidia에 대해 여전히 낙관적이지만 주식 전망은 제각각입니다."
-    },
-    {
-      "title": "IREN Co-CEO Touts Microsoft, Nvidia Wins As Bitcoin Mining Era Winds Down — So Why Are Investors Still Worried?",
-      "tickers": [
-        "MSFT"
-      ],
-      "related_tickers": [
-        "IREN",
-        "MSFT",
-        "NVDA",
-        "BTC-USD"
-      ],
-      "publisher": "Stocktwits",
-      "published_kst": "2026-12-31T14:29+09:00",
-      "published_ts": 1798694988,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/iren-co-ceo-touts-microsoft-052948807.html",
-      "title_ko": "IREN 공동 CEO는 비트코인 ​​채굴 시대가 끝나감에 따라 Microsoft와 Nvidia가 승리할 것이라고 선전합니다. 그런데 투자자들이 여전히 걱정하는 이유는 무엇입니까?",
-      "summary": "Co-CEO Daniel Roberts did not comment on a dispute over an additional 150 megawatts that is ongoing as the company also needs billions more to complete its spending plan.",
-      "summary_ko": "공동 CEO인 다니엘 로버츠(Daniel Roberts)는 회사가 지출 계획을 완료하기 위해 수십억 달러가 더 필요하기 때문에 진행 중인 추가 150메가와트에 대한 분쟁에 대해서는 언급하지 않았습니다."
-    },
-    {
       "title": "PLTR Stock Hits Record High As Beth Kindig Flags ‘Rare’ AI Growth — Analyst Sees Pentagon AI Business Doubling In 2027",
       "tickers": [
         "PLTR"
@@ -1060,8 +1222,7 @@
     {
       "title": "VanEck Reveals 6 Stocks To Watch For 2027",
       "tickers": [
-        "AVGO",
-        "AMD"
+        "AVGO"
       ],
       "related_tickers": [
         "BTC-USD",
@@ -1082,8 +1243,6 @@
     {
       "title": "AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis — Sees AI’s ‘Most Underappreciated’ Trade Taking Off",
       "tickers": [
-        "MSFT",
-        "AMD",
         "INTC"
       ],
       "related_tickers": [
@@ -1119,60 +1278,26 @@
       "summary_ko": "유가가 100달러에 이르고 연준의 결정이 임박한 상황에서 Kevin Mahn은 자신이 장기적으로 여전히 낙관적인 이유를 설명하고 자신이 어디에 돈을 투자하는지, 그리고 자신이 여전히 소유하고 있는 7개 기업에 대해 설명합니다."
     },
     {
-      "title": "'I Cut Them Off': Elon Musk Says Tesla and SpaceX Lost Anthropic Access Over 'Tainted Data', but Got It Back Within Days",
+      "title": "US markets point to more losses with the S&P 500 on track for its longest losing streak since 2011",
       "tickers": [
-        "TSLA"
+        "MRVL"
       ],
       "related_tickers": [
-        "SPCX",
-        "ANT",
-        "TSLA"
-      ],
-      "publisher": "Benzinga",
-      "published_kst": "2026-12-31T11:44+09:00",
-      "published_ts": 1798685041,
-      "link": "https://finance.yahoo.com/technology/ai/articles/cut-them-off-elon-musk-024401743.html",
-      "title_ko": "'나는 그들을 잘라버렸다': Elon Musk는 Tesla와 SpaceX가 '오염된 데이터'로 인해 인류의 접근권을 잃었지만 며칠 내에 다시 되찾았다고 말했습니다.",
-      "summary": "Space Exploration Technologies Corp. (NASDAQ:SPCX) and Tesla Inc.",
-      "summary_ko": "Space Exploration Technologies Corp.(NASDAQ:SPCX) 및 Tesla Inc."
-    },
-    {
-      "title": "Why AI hardware wins or loses before customers ever use it",
-      "tickers": [
+        "^GSPC",
+        "CL=F",
+        "MU",
+        "^DJI",
+        "^IXIC",
+        "MRVL",
         "AMD"
       ],
-      "related_tickers": [
-        "AMD",
-        "AMZN",
-        "ORCL",
-        "META",
-        "MSFT",
-        "GOOGN"
-      ],
-      "publisher": "TheStreet",
-      "published_kst": "2026-12-31T11:03+09:00",
-      "published_ts": 1798682580,
-      "link": "https://finance.yahoo.com/technology/ai/articles/why-ai-hardware-wins-loses-020300830.html",
-      "title_ko": "AI 하드웨어가 고객이 사용하기 전에 승리하거나 패배하는 이유",
-      "summary": "James Demmert, chief investment officer of Main Street Research, sees opportunity in semiconductor stocks while arguing against an oversized technology allocation.",
-      "summary_ko": "Main Street Research의 최고 투자 책임자인 James Demmert는 과도한 기술 할당에 반대하면서 반도체 주식에서 기회를 보고 있습니다."
-    },
-    {
-      "title": "Broadcom vs. Dell Technologies: Which AI-Driven Stock Is a Better Buy for 2027?",
-      "tickers": [
-        "AVGO"
-      ],
-      "related_tickers": [
-        "DELL",
-        "AVGO"
-      ],
-      "publisher": "Motley Fool",
-      "published_kst": "2026-12-31T10:20+09:00",
-      "published_ts": 1798680003,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-vs-dell-technologies-ai-012003225.html",
-      "title_ko": "Broadcom vs. Dell Technologies: 2027년에는 어떤 AI 기반 주식이 더 나은 매수인가요?",
-      "summary": "Broadcom reported roughly $45 billion in annual free cash flow, while Dell Technologies' revenue rose about 72% to roughly $179 billion as AI server demand s...",
-      "summary_ko": "Broadcom은 연간 잉여 현금 흐름이 약 450억 달러에 달한다고 보고한 반면, Dell Technologies의 매출은 AI 서버 수요 증가로 인해 약 72% 증가한 약 1,790억 달러를 기록했습니다."
+      "publisher": "Associated Press",
+      "published_kst": "2026-12-31T11:10+09:00",
+      "published_ts": 1798683045,
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/tokyo-other-asian-markets-closed-021045077.html",
+      "title_ko": "미국 시장은 S&P 500이 2011년 이후 최장 연속 손실을 기록하면서 더 많은 손실을 입었다고 지적합니다.",
+      "summary": "markets are pointing to more losses before the opening bell Thursday, with the S&P 500 heading for its fourth straight monthly drop in what would be its longest losing streak since 2011.Oil prices are sharply higher on a report that President Donald Trump is considering major military strikes on Iran as frustration gro",
+      "summary_ko": "시장은 목요일 개장 전에 더 많은 손실을 예고하고 있으며 S&P 500은 4개월 연속 하락세를 보이며 2011년 이후 가장 긴 연속 하락세를 기록했습니다. 도널드 트럼프 대통령이 이란에 대한 대규모 군사 공격을 좌절감으로 간주하고 있다는 보도에 유가가 급등했습니다."
     },
     {
       "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation —  ANT, UBER, INTC, NVDA, SPCX In Focus",
@@ -1415,123 +1540,6 @@
       "title_ko": "이튼 대 코닝: 2027년에는 어느 주식을 사는 것이 더 나을까요?",
       "summary": "Eaton grew revenue about 20.1% to roughly $32.0 billion while Corning lifted revenue about 18.8% over the 12 months ended Sept. 30, 2026.",
       "summary_ko": "이튼은 2026년 9월 30일까지 12개월 동안 매출이 약 20.1% 증가한 약 320억 달러에 이르렀고, 코닝은 매출이 약 18.8% 증가했습니다."
-    },
-    {
-      "title": "Quantum computing stocks: sentiment, fundamentals, and a relative ranking",
-      "tickers": [
-        "INTC"
-      ],
-      "related_tickers": [
-        "QTUM",
-        "IBM",
-        "WQTM",
-        "INTC",
-        "QUBT",
-        "IONQ"
-      ],
-      "publisher": "Investing.com",
-      "published_kst": "2026-12-31T06:07+09:00",
-      "published_ts": 1798664872,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/quantum-computing-stocks-sentiment-fundamentals-210752741.html",
-      "title_ko": "양자 컴퓨팅 주식: 정서, 펀더멘털 및 상대 순위",
-      "summary": "Investing.com -- Quantum stocks are in a hangover after a euphoric run. The Defiance Quantum ETF (QTUM) trades at $125.50, down 16.4% over 3 months and 23.1% over 6 months.",
-      "summary_ko": "Investing.com -- 퀀텀 주식은 호황을 누리다가 숙취에 빠졌습니다. Defiance Quantum ETF(QTUM)는 3개월 동안 16.4%, 6개월 동안 23.1% 하락한 $125.50에 거래됩니다."
-    },
-    {
-      "title": "Intel (INTC) Has Fallen 53% Since September. Did Billionaires Buy the Top?",
-      "tickers": [
-        "INTC"
-      ],
-      "related_tickers": [
-        "INTC"
-      ],
-      "publisher": "Insider Monkey",
-      "published_kst": "2026-12-31T05:43+09:00",
-      "published_ts": 1798663383,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-fallen-53-since-204303468.html",
-      "title_ko": "인텔(INTC)은 9월 이후 53% 하락했습니다. 억만장자들이 최고가를 샀는가?",
-      "summary": "Intel Corporation (NASDAQ:INTC) ranks sixth on our list of Billionaires Quietly Loaded Up on These 10 Stocks Before the Sell-Off. On the surface, the third quarter of 2026 painted a perfect picture of the market.",
-      "summary_ko": "Intel Corporation(NASDAQ:INTC)은 매도 전 10개 주식에 조용히 투자한 억만장자 목록에서 6위를 차지했습니다. 표면적으로는 2026년 3분기가 시장의 완벽한 그림을 그렸습니다."
-    },
-    {
-      "title": "The S&P 500 Is Ending 2026 5% Below Its Record. Should You Sell Before 2027?",
-      "tickers": [
-        "SPY"
-      ],
-      "related_tickers": [
-        "^GSPC",
-        "SPY",
-        "AGG",
-        "AMZN"
-      ],
-      "publisher": "Trefis",
-      "published_kst": "2026-12-31T05:35+09:00",
-      "published_ts": 1798662903,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-ending-2026-5-203503539.html",
-      "title_ko": "S&P 500은 2026년 기록을 5% 밑돌며 마감하고 있습니다. 2027년 이전에 판매해야 합니까?",
-      "summary": "You may be wondering whether to sell some stocks before the new year. The S&P 500, an index of 500 large US companies, is not ending 2026 at a high.",
-      "summary_ko": "새해가 되기 전에 일부 주식을 팔아야 할지 고민이 되실 수도 있습니다. 미국 대기업 500개 지수인 S&P 500은 2026년을 고점으로 끝내지 못하고 있다."
-    },
-    {
-      "title": "Goldman Is Cutting Memory Stocks With One Hand and Calling Micron a Buy With the Other",
-      "tickers": [
-        "SPY"
-      ],
-      "related_tickers": [
-        "GS",
-        "MU",
-        "SNDK",
-        "SPY"
-      ],
-      "publisher": "24/7 Wall St.",
-      "published_kst": "2026-12-31T05:32+09:00",
-      "published_ts": 1798662747,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-cutting-memory-stocks-one-203227432.html",
-      "title_ko": "골드만삭스는 한 손으로 메모리 주식을 줄이고 다른 손으로 마이크론을 매수하고 있다",
-      "summary": "One Goldman unit trimmed its memory bets just as another told investors to buy Micron after a seven-day slide. Both claim to see the supply picture clearly, and only one can be right about what 2028 brings.",
-      "summary_ko": "Goldman의 한 부서는 7일간의 하락 이후 투자자들에게 Micron을 매수하라고 지시한 것처럼 메모리 베팅을 줄였습니다. 두 사람 모두 공급 상황을 명확하게 보고 있다고 주장하며, 2028년이 가져올 상황에 대해 단 한 사람만이 옳을 수 있습니다."
-    },
-    {
-      "title": "5 Mega-Cap Stocks Hedge Funds Are Piling Into Ahead of 2027",
-      "tickers": [
-        "INTC"
-      ],
-      "related_tickers": [
-        "JPM",
-        "GS",
-        "INTC",
-        "META",
-        "MS",
-        "PLTR",
-        "MK"
-      ],
-      "publisher": "Insider Monkey",
-      "published_kst": "2026-12-31T05:25+09:00",
-      "published_ts": 1798662333,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/5-mega-cap-stocks-hedge-202533337.html",
-      "title_ko": "2027년을 앞두고 헤지펀드가 몰려드는 대형주 5개",
-      "summary": "Some of the biggest financial institutions believe that despite concerns relating to stock valuations and interest rates, as well as whether expenditure on AI will continue to be robust, there are further favorable conditions which may underpin further positive stock market performance in 2027.",
-      "summary_ko": "일부 대형 금융 기관은 주식 평가 및 이자율에 대한 우려와 AI에 대한 지출이 계속해서 견고한지 여부에도 불구하고 2027년에 더욱 긍정적인 주식 시장 성과를 뒷받침할 수 있는 유리한 조건이 있다고 믿고 있습니다."
-    },
-    {
-      "title": "Nvidia’s AI Chip Dominance Faces a 2027 Inference Test",
-      "tickers": [
-        "MRVL"
-      ],
-      "related_tickers": [
-        "NVDA",
-        "MSFT",
-        "AVGO",
-        "AMD",
-        "MRVL"
-      ],
-      "publisher": "24/7 Wall St.",
-      "published_kst": "2026-12-31T05:15+09:00",
-      "published_ts": 1798661732,
-      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-ai-chip-dominance-faces-201532121.html",
-      "title_ko": "엔비디아의 AI 칩 지배력, 2027년 추론 테스트에 직면",
-      "summary": "Nvidia's revenue keeps climbing, yet its biggest customers are quietly building chips of their own. As AI shifts from training models to running them, which...",
-      "summary_ko": "Nvidia의 수익은 계속 증가하고 있지만 최대 고객은 조용히 자체 칩을 만들고 있습니다. AI가 모델 훈련에서 실행으로 전환함에 따라..."
     }
   ],
   "errors": [],
